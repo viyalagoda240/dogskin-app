@@ -1,0 +1,30 @@
+name: dogskin_app
+description: DogSkin - dog skin disease detection app (owners)
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.7.0                     # HTTP client (JSON + multipart uploads)
+  provider: ^6.1.2                # state management
+  flutter_secure_storage: ^9.2.2  # stores login tokens safely
+  image_picker: ^1.1.2            # camera / gallery
+  tflite_flutter: ^0.12.1         # runs the .tflite model on the phone
+  image: ^4.2.0                   # resize/crop before the model
+  fl_chart: ^0.69.0               # dog progress chart
+  intl: ^0.19.0                   # date formatting
+  url_launcher: ^6.3.1            # call the vet's clinic
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/model/

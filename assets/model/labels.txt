@@ -1,0 +1,6 @@
+demodicosis
+dermatitis
+fungal_infection
+healthy
+hypersensitivity
+ringworm
